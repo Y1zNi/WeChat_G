@@ -1,0 +1,16 @@
+# 微信联系人信息管理服务配置文件
+
+# 服务配置
+server:
+  host: 127.0.0.1  # 服务监听地址
+  port: 3001        # 服务端口（可通过命令行参数 --port 覆盖）
+
+# 数据库配置
+database:
+  # SQLite 数据库（默认）
+  url: sqlite:///./wechat_contacts_service.db
+  
+  # 如果需要使用其他数据库，可以修改为：
+  # PostgreSQL: postgresql://user:password@localhost/dbname
+  # MySQL: mysql+pymysql://user:password@localhost/dbname
+
